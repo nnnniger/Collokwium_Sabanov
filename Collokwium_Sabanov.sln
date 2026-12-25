@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collokwium_Sabanov", "Collokwium_Sabanov\Collokwium_Sabanov.csproj", "{DE2C804B-DEC4-4C94-A1DB-7D30522D949F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE2C804B-DEC4-4C94-A1DB-7D30522D949F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE2C804B-DEC4-4C94-A1DB-7D30522D949F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE2C804B-DEC4-4C94-A1DB-7D30522D949F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE2C804B-DEC4-4C94-A1DB-7D30522D949F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9DEFC6C2-DDFE-49EA-8A7B-7F4C6BE7CA3B}
+	EndGlobalSection
+EndGlobal
